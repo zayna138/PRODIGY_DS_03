@@ -1,31 +1,39 @@
-# PRODIGY_DS_03 - Decision Tree Classifier
+# PRODIGY_DS_03 - Titanic Survival Prediction (Machine Learning)
 
-## Objective
-Build a Decision Tree Classifier to predict whether a customer will purchase a product or service based on demographic and behavioral data.
+This project is part of my Data Science Internship at Prodigy InfoTech.
 
-## Dataset
-Bank Marketing Dataset
+## 📌 Objective
+To build a machine learning model that predicts whether a passenger survived the Titanic disaster.
 
-## Tools & Libraries
+## 🛠 Tools Used
 - Python
 - Pandas
 - NumPy
+- Scikit-learn
 - Matplotlib
 - Seaborn
-- Scikit-learn
 
-## Machine Learning Workflow
-- Data Loading
-- Data Preprocessing
-- Label Encoding
-- Train-Test Split
-- Decision Tree Model Training
-- Model Evaluation
+## 📊 Workflow
+- Data cleaning and preprocessing
+- Handling missing values
+- Feature selection
+- Train-test split
+- Model building (Logistic Regression / Random Forest)
+- Model evaluation
+
+## 🤖 Model Used
+- Logistic Regression (or Random Forest if used)
+
+## 📈 Evaluation Metrics
+- Accuracy Score
 - Confusion Matrix
-- Decision Tree Visualization
 
-## Results
-The Decision Tree Classifier successfully predicted customer subscription behavior and achieved good classification performance.
+## 📊 Visual Outputs
+- Confusion Matrix
+- Feature Importance (if applicable)
 
-## Conclusion
-This project demonstrates how machine learning can be applied to customer behavior prediction using a Decision Tree Classifier.
+## 🚀 Outcome
+Successfully built a classification model to predict Titanic passenger survival using machine learning techniques.
+
+---
+⭐ Prodigy InfoTech Data Science Internship Project
